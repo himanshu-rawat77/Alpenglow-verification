@@ -1,0 +1,30 @@
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2.16 of 31 December 2020 (rev: cdddf55)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 88 and seed -6636160833454628212 with 1 worker on 16 cores with 3559MB heap and 64MB offheap memory [pid: 14172] (Windows 11 10.0 amd64, Eclipse Adoptium 25 x86_64, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file C:\Users\Himanshu Rawat\Desktop\projects\alpenglow\TLC.tla
+Parsing file C:\Users\Himanshu Rawat\AppData\Local\Temp\Naturals.tla
+Parsing file C:\Users\Himanshu Rawat\AppData\Local\Temp\Sequences.tla
+Parsing file C:\Users\Himanshu Rawat\AppData\Local\Temp\FiniteSets.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2025-09-26 17:37:21)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2229:1 @!@!@
+The initial predicate Init specified in the configuration file
+is not defined in the specification.
+@!@!@ENDMSG 2229 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 514ms at (2025-09-26 17:37:21)
+@!@!@ENDMSG 2186 @!@!@
